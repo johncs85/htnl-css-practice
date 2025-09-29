@@ -129,3 +129,36 @@ nav{
     display: inline-block;
     margin-right: 1rem;
 }
+
+/* Hero section  */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #fff;
+
+}
+
+.hero-left {
+    width: 50%;
+}
+
+.hero-right {
+    width: 40%;
+    border: 1px solid #000;
+}
+
+.thumbnails {
+    display: flex;
+    padding: 0.3rem;
+}
+
+.thumbnail {
+    width: 16px;
+    height: 16px;
+    margin-left: 1rem;
+    border: 1px solid #000;
+    border-radius: 100%;
+  }
+
+  
